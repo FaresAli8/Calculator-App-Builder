@@ -1,0 +1,14 @@
+{
+    "projectName": "ProCalc",
+    "packageName": "com.procalc.app",
+    "sdkVersion": 34,
+    "language": "Kotlin",
+    "framework": "Jetpack Compose",
+    "features": [
+        "Advanced Math Engine (Shunting-yard)",
+        "Material 3 Design",
+        "Dark/Light Mode",
+        "History",
+        "Arabic/English Support"
+    ]
+}
